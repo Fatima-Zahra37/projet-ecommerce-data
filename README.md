@@ -151,6 +151,18 @@ pip install -r requirements.txt
 
 ---
 
+## Aperçu du dashboard
+
+**Page CA & Marge** — vue d'ensemble de la performance 2023 vs 2024
+
+![Dashboard CA et Marge](images/dashboard_ca_marge.png)
+
+**Page Retours & Fidélité** — identification des catégories à risque
+
+![Dashboard Retours et Fidélité](images/dashboard_retours_fidelite.png)
+
+---
+
 ## Principaux enseignements
 
 - Le chiffre d'affaires et la marge progressent quasiment au même rythme (+101,3% et +99,6%) entre 2023 et 2024 : la croissance ne se fait pas au détriment de la rentabilité.
