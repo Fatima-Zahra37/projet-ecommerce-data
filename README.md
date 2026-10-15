@@ -1,5 +1,7 @@
 # Projet Data Analyst — Analyse e-commerce 2023 vs 2024
 
+> 🎓 **Projet de certification** — Formation Data Analyst DATAGONG (certifiée QUALIOPI), 2026
+
 ## Contexte
 
 Ce projet a été réalisé dans le cadre d'une formation Data Analyst. Il simule une mission en entreprise e-commerce chez **TheLook Europe** : analyser la performance commerciale sur un périmètre défini et comparer les années 2023 et 2024.
