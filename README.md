@@ -1,4 +1,4 @@
-# 👗 E-commerce TheLook (France, rayon Femme) : la croissance 2023-2024 est-elle rentable ?
+# 👗 E-commerce TheLook (France, rayon Femme) : la hausse du chiffre d'affaires 2023-2024 est-elle rentable ?
 
 > 🎓 **Projet de certification** : formation Data Analyst DATAGONG (certifiée QUALIOPI), 2026
 
@@ -6,7 +6,7 @@
 
 ## Question métier
 
-La croissance est-elle rentable, et sur quoi repose-t-elle ?
+La hausse du chiffre d'affaires 2023-2024 est-elle rentable, et d'où vient-elle ?
 
 ---
 
